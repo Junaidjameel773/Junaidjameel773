@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="40" viewBox="0 0 620 40">
+  <style>
+    text { font: 600 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #1f6feb; opacity: 0; text-anchor: middle; }
+    .l1 { animation: show 9s infinite 0s; }
+    .l2 { animation: show 9s infinite 3s; }
+    .l3 { animation: show 9s infinite 6s; }
+    @keyframes show { 0% { opacity: 0; } 4% { opacity: 1; } 30% { opacity: 1; } 34% { opacity: 0; } 100% { opacity: 0; } }
+  </style>
+  <text class="l1" x="310" y="27">AI Engineer at Proxima AI</text>
+  <text class="l2" x="310" y="27">LLMs · RAG · Agents · Automation</text>
+  <text class="l3" x="310" y="27">Open source: llm-serve-bench · ragbench · prompt-diff-kit</text>
+</svg>

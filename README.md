@@ -1,11 +1,63 @@
-# 🧭 About Me:
-I'm an AI Engineer building agentic AI systems, voice agents and production RAG.<br><br>- 🔭 Currently working on real-time speech-to-speech voice agents (OpenAI Realtime, Gemini Live) and multi-tenant AI agent platforms<br>- 🌱 Currently learning MCP (Model Context Protocol) servers, multi-agent orchestration with agent SDKs, and LLM evals & observability<br>- 👯 Looking to collaborate on open-source MCP tools, agentic RAG, voice AI and applied ML research<br>- 💬 Ask me about agentic RAG, voice agents, tool-calling LLMs, FastAPI backends, deploying LLM apps<br>- 🌪 Research: multi-modal CNN-LSTM models with cross-attention for tropical cyclone intensity estimation (MS in AI)<br>- ⚡ Fun fact: my best ideas show up somewhere between the second and third cup of chai ☕
+<p align="center">
+  <img src="docs/images/banner.png" width="100%" alt="Junaid Jameel, AI Engineer at Proxima AI: LLMs, RAG, agents and automation">
+  <br/>
+  <img src="docs/images/typing.svg" alt="AI Engineer at Proxima AI · LLMs, RAG, Agents, Automation · Open source: llm-serve-bench, ragbench, prompt-diff-kit">
+  <br/>
+  <a href="https://junaidjameel.me"><img src="https://img.shields.io/badge/Website-junaidjameel.me-0F766E?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://junaidjameel.me/Junaid-Jameel-CV.pdf"><img src="https://img.shields.io/badge/PDF-CV-red?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
+  <a href="https://linkedin.com/in/junaid-jameel"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:junaidjameel773@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://huggingface.co/JJ-773"><img src="https://img.shields.io/badge/HuggingFace-JJ--773-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
+  <a href="https://pypi.org/user/Junaid77516926/"><img src="https://img.shields.io/badge/PyPI-packages-3775A9?style=flat-square&logo=pypi&logoColor=white"></a>
+</p>
 
+- 💼 **AI Engineer at [Proxima AI](https://github.com/Proxima-AI-Co)** since May 2025, building LLM applications, agentic automation and production RAG, from retrieval and tool calling to serving and evaluation (including real-time voice agents).
+- 🎓 **MSAI, NED University of Engineering and Technology.** Research: a multi-modal CNN–LSTM with cross-attention for tropical cyclone intensity in the North Indian Ocean; cross-basin transfer learning cuts RMSE from 22.8 to 12.2 kt ([code](https://github.com/Junaidjameel773/cyclone-intensity-nio), [model](https://huggingface.co/JJ-773/cyclone-intensity-nio)).
+- 📊 **Latest:** [llm-serve-bench](https://github.com/Junaidjameel773/llm-serve-bench). On an RTX 3060 Ti, 4-bit Qwen2.5-1.5B is 2.4× faster than fp16 for one user, but only 7–13% faster at 8 concurrent requests; on Qwen2.5-0.5B vLLM serves 37% more tokens/s than llama.cpp at 8 requests.
+- 📦 **Open source:** [prompt-diff-kit](https://pypi.org/project/prompt-diff-kit/) on PyPI, a RAG eval kit ([ragbench](https://github.com/Junaidjameel773/ragbench)) and a 4 MB [Roman Urdu sentiment model](https://huggingface.co/spaces/JJ-773/roman-urdu-sentiment) that runs in the browser.
+- 🌱 **Learning:** MCP servers, multi-agent orchestration, LLM evals and observability.
+- ⚡ **Fun fact:** my best ideas show up somewhere between the second and third cup of chai ☕
 
-## 📡 Socials:
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?logo=googlechrome&logoColor=white)](https://junaidjameel.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/junaid-jameel) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:junaidjameel773@gmail.com) 
+<div align="center">
 
-# 🧱 Tech Stack:
+### 🖥️ Projects
+
+#### LLM engineering
+
+<table>
+<tr><td><a href="https://github.com/Junaidjameel773/llm-serve-bench">llm-serve-bench</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/llm-serve-bench?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/vLLM-black?style=flat-square&logo=vllm"> <img src="https://img.shields.io/badge/llama.cpp-black?style=flat-square"> <img src="https://img.shields.io/badge/asyncio-black?style=flat-square&logo=python"> <a href="https://github.com/Junaidjameel773/llm-serve-bench/tree/main/docs/benchmarks"><img src="https://img.shields.io/badge/Results-black?style=flat-square&logo=githubactions"></a></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/citerag">citerag: cited RAG API</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/citerag?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"> <img src="https://img.shields.io/badge/ChromaDB-black?style=flat-square"> <img src="https://img.shields.io/badge/Docker-black?style=flat-square&logo=docker"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/ragbench">ragbench: RAG evaluation</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/ragbench?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/pytest-black?style=flat-square&logo=pytest"> <img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/prompt-diff">prompt-diff: A/B prompt testing</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/prompt-diff?style=flat-square&labelColor=black"/></td><td><a href="https://pypi.org/project/prompt-diff-kit/"><img src="https://img.shields.io/badge/PyPI-black?style=flat-square&logo=pypi"></a> <img src="https://img.shields.io/badge/Typer-black?style=flat-square&logo=python"> <a href="https://pepy.tech/project/prompt-diff-kit"><img src="https://static.pepy.tech/badge/prompt-diff-kit"></a></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/yt-learn">yt-learn: YouTube to study notes</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/yt-learn?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"> <img src="https://img.shields.io/badge/Streamlit-black?style=flat-square&logo=streamlit"> <img src="https://img.shields.io/badge/Gemini-black?style=flat-square&logo=googlegemini"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/jd-match">jd-match: CV vs job description</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/jd-match?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"> <img src="https://img.shields.io/badge/Streamlit-black?style=flat-square&logo=streamlit"> <img src="https://img.shields.io/badge/Pydantic-black?style=flat-square&logo=pydantic"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/pdf-tables">pdf-tables: PDF tables to CSV/JSON</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/pdf-tables?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"> <img src="https://img.shields.io/badge/pdfplumber-black?style=flat-square&logo=adobeacrobatreader"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/AI-Ticket-Agent">AI Ticket Agent</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/AI-Ticket-Agent?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"> <img src="https://img.shields.io/badge/Streamlit-black?style=flat-square&logo=streamlit"> <img src="https://img.shields.io/badge/Groq-black?style=flat-square&logo=groq"></td></tr>
+</table>
+
+#### Machine learning and research
+
+<table>
+<tr><td><a href="https://github.com/Junaidjameel773/cyclone-intensity-nio">Cyclone intensity (CNN–LSTM)</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/cyclone-intensity-nio?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/PyTorch-black?style=flat-square&logo=pytorch"> <a href="https://huggingface.co/JJ-773/cyclone-intensity-nio"><img src="https://img.shields.io/badge/Model-black?style=flat-square&logo=huggingface"></a> <img src="https://img.shields.io/badge/Satellite_imagery-black?style=flat-square"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/cyclone-tracker">Cyclone tracker map</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/cyclone-tracker?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Leaflet-black?style=flat-square&logo=leaflet"> <img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"> <img src="https://img.shields.io/badge/NOAA_IBTrACS-black?style=flat-square&logo=python"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/roman-urdu-sentiment">Roman Urdu sentiment</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/roman-urdu-sentiment?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/scikit--learn-black?style=flat-square&logo=scikitlearn"> <a href="https://huggingface.co/spaces/JJ-773/roman-urdu-sentiment"><img src="https://img.shields.io/badge/Demo-black?style=flat-square&logo=huggingface"></a></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/exptrack">exptrack: experiment tracker</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/exptrack?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/SQLite-black?style=flat-square&logo=sqlite"> <img src="https://img.shields.io/badge/Plotly-black?style=flat-square&logo=plotly"> <img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"></td></tr>
+</table>
+
+#### Data and automation
+
+<table>
+<tr><td><a href="https://github.com/Junaidjameel773/AI-Powered-Web-Crawler-and-Content-Formatter">AI web crawler</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/AI-Powered-Web-Crawler-and-Content-Formatter?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/asyncio-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/Gemini-black?style=flat-square&logo=googlegemini"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/YouTube-Channel-Analytics-Pipeline">YouTube analytics pipeline</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/YouTube-Channel-Analytics-Pipeline?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/YouTube_API-black?style=flat-square&logo=youtube"> <img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"></td></tr>
+<tr><td><a href="https://github.com/Junaidjameel773/YouTube-Video-Summarizer">YouTube video summarizer</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Junaidjameel773/YouTube-Video-Summarizer?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Streamlit-black?style=flat-square&logo=streamlit"> <img src="https://img.shields.io/badge/Gemini-black?style=flat-square&logo=googlegemini"></td></tr>
+</table>
+
+</div>
+
+<details>
+<summary>🧱 Tech stack</summary>
+<br>
+
 **Languages**<br/>
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
@@ -27,17 +79,12 @@ I'm an AI Engineer building agentic AI systems, voice agents and production RAG.
 **Tools & Testing**<br/>
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 
-# 🏗️ Featured Projects:
-| Project | What it does | Stack |
-|---|---|---|
-| [**cyclone-intensity-nio**](https://github.com/Junaidjameel773/cyclone-intensity-nio) | Multi-modal CNN–LSTM with cross-attention for tropical cyclone intensity estimation in the North Indian Ocean. Cross-basin transfer learning cuts RMSE from 22.8 to 12.2 kt. | PyTorch, satellite imagery |
-| [**AI-Ticket-Agent**](https://github.com/Junaidjameel773/AI-Ticket-Agent) | Customer support ticketing with zero-shot classification, sentiment-driven priority and RAG replies. | FastAPI, Streamlit, ChromaDB, Groq |
-| [**AI Web Crawler**](https://github.com/Junaidjameel773/AI-Powered-Web-Crawler-and-Content-Formatter) | Async crawler that extracts internal links and converts pages into clean Markdown with Gemini. | asyncio, Gemini |
-| [**YouTube Channel Analytics Pipeline**](https://github.com/Junaidjameel773/YouTube-Channel-Analytics-Pipeline) | Data pipeline that extracts, processes and stores YouTube channel metadata via the YouTube Data API v3. | Python, YouTube Data API |
-| [**YouTube Video Summarizer**](https://github.com/Junaidjameel773/YouTube-Video-Summarizer) | Paste a YouTube link, get structured notes from the transcript. | Streamlit, Gemini |
+</details>
 
-# 📈 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=junaidjameel773&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&v=2)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=junaidjameel773&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact&v=2)
+<details>
+<summary>📈 GitHub stats</summary>
+<br>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![](https://github-readme-stats.shion.dev/api?username=junaidjameel773&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&v=2)
+
+</details>
