@@ -81,10 +81,18 @@
 
 </details>
 
-<details>
+<details open>
 <summary>📈 GitHub stats</summary>
 <br>
 
-![](https://github-readme-stats.shion.dev/api?username=junaidjameel773&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&v=2)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Junaidjameel773&theme=dracula&utcOffset=5" alt="Contributions in the last year">
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Junaidjameel773&theme=dracula" alt="Top languages by repo" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Junaidjameel773&theme=dracula" alt="Top languages by commit" width="49%">
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Junaidjameel773&theme=dracula" alt="GitHub stats" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Junaidjameel773&theme=dracula&utcOffset=5" alt="Commits by hour (PKT)" width="49%">
+</p>
 
 </details>
